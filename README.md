@@ -15,7 +15,8 @@ gcc skin2candy.c -O2 -o skin2candy -lz
 ```
 and for Windows usage:
 ```bash
-sudo pacman -S --needed mingw-w64-gcc mingw-w64-zlib
+sudo pacman -S --needed mingw-w64-gcc
+paru -S mingw-w64-zlib
 ```
 after that:
 ```bash
